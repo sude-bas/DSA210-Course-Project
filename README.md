@@ -11,7 +11,7 @@ Photo metadata is collected using Apple Shortcuts. The collected data includes:
 - Longitude
 - Device model
 
-## Current Progress
+## Current Progress - December 17, 2026
 - Research question defined.
 - Photo metadata extraction shortcut developed.
 - Data collection completed.
@@ -19,4 +19,20 @@ Photo metadata is collected using Apple Shortcuts. The collected data includes:
 ## Next Steps
 - Clean and preprocess the dataset.
 - Calculate distances from home.
+- Perform exploratory data analysis and statistical analysis.
+
+
+## Progress Update – December 19, 2026
+
+### Data Preparation
+
+- Used Python and Pandas in JupyterLab.
+- Combined 14 CSV files into a dataset of 7,337 photo records.
+- Standardized dates, corrected data types, and handled missing values.
+- Checked geographical coordinates, device models, and duplicate records.
+- Saved the cleaned dataset as `combined_photo_data.csv`.
+
+### Next Steps
+
+- Calculate distance from home.
 - Perform exploratory data analysis and statistical analysis.
