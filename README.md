@@ -68,3 +68,21 @@ Photo metadata is collected using Apple Shortcuts. The collected data includes:
 - Test differences between new and familiar destinations using the Mann-Whitney U test.
 - Evaluate the statistical significance of Spearman correlation.
 - Conduct robustness checks.
+
+## Progress Update – December 28, 2026
+
+### Hypothesis Testing
+
+- Tested destination novelty (Mann–Whitney U) and geographical distance (Spearman correlation).
+- Performed a trip-level robustness check.
+- Compared overall and travel-only distance correlations.
+- Interpreted results and identified limitations.
+
+**Key results**
+
+- Daily photo counts were higher at new destinations than at familiar ones (median 75.5 vs. 5, p < 0.001).
+- This held at the trip level (5 vs. 6 trips, p = 0.026).
+- Distance was positively correlated with photo counts (ρ = 0.34, p < 0.001).
+- On travel days only, the correlation was weak and not significant (ρ = 0.16, p = 0.081).
+
+Status: Completed
