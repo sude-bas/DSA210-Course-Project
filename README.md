@@ -85,4 +85,15 @@ Photo metadata is collected using Apple Shortcuts. The collected data includes:
 - Distance was positively correlated with photo counts (ρ = 0.34, p < 0.001).
 - On travel days only, the correlation was weak and not significant (ρ = 0.16, p = 0.081).
 
-Status: Completed
+### Modeling
+
+- Developed three linear regression models using distance,
+  novelty, and both variables.
+- Evaluated model performance using leave-one-trip-out
+  cross-validation, MAE, and R².
+- Compared the models against a baseline prediction.
+- Conducted a sensitivity analysis excluding Hamburg.
+- Visualized and interpreted the modeling results.
+
+The novelty-only model performed best in the full
+modeling dataset.
