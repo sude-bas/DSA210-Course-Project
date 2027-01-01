@@ -1,4 +1,4 @@
-# Beyond Distance 📸
+# Beyond Distance
 
 ### Does geographical distance or destination novelty better explain my photo-taking behavior?
 
